@@ -9,7 +9,7 @@ Before reimplementing Keras from scratch, you need to deeply understand how neur
 ## Quick start
 
 ```bash
-git clone https://github.com/yourusername/mnist-nn-from-scratch.git
+git clone https://github.com/ommallick02/MNIST-NN-From-Scratch
 cd mnist-nn-from-scratch
 pip install -r requirements.txt
 jupyter notebook notebooks/mnist-nn-2layer-master.ipynb
